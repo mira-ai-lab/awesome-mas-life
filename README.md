@@ -205,6 +205,7 @@ We organize the literature around **four main pillars**:
 | 2025 | `Mem0` | Mem0: Building Production-Ready AI Agents with Scalable Long-Term Memory | ![chhikara2025mem0](figs/chhikara2025mem0.png) | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2504.19413) | [![Github](https://img.shields.io/badge/Github-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mem0ai/mem0) |
 | 2025 | `SeCom` | SeCom: On Memory Construction and Retrieval for Personalized Conversational Agents | ![pan2025secom](figs/pan2025secom.png) | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2502.05589) | [![Github](https://img.shields.io/badge/Github-000000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/microsoft/SeCom) |
 | 2025 | `ENGRAM` | ENGRAM: Effective, Lightweight Memory Orchestration for Conversational Agents | ![patel2025engram](figs/patel2025engram.png) | [![Paper](https://img.shields.io/badge/paper-A42C25?style=for-the-badge&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2511.12960) | ![Placeholder](https://img.shields.io/badge/placeholder-9E9E9E?style=for-the-badge&logo=github&logoColor=white) |
+| Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | [ReMynd](https://remyndai.com) | - | - | - | - |
 
 ##### Maintenance
 
